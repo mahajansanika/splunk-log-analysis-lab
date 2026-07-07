@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Never commit real/raw log files or credentials if you add them later
+*.log
+*.env
+secrets/
